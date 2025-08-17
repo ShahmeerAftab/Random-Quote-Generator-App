@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Generator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/5460b7fe68.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="flex flex-col justify-center items-center min-h-screen bg-emerald-100 space-y-6 px-3 sm:px-4">
+
+    <!-- Heading -->
+    <h1 class="text-xl sm:text-3xl md:text-5xl font-extrabold pb-5 text-emerald-700 drop-shadow-lg tracking-wide uppercase text-center leading-snug">
+      Random Quote Generator App
+    </h1>
+
+    <!-- Card -->
+    <div class="w-full max-w-2xl border-4 rounded-lg bg-white text-center border-orange-200 shadow-lg p-4 sm:p-6 md:p-8">
+      
+      <!-- Quote Title -->
+      <h1 class="text-lg sm:text-2xl md:text-3xl text-[#B45309] font-semibold inline-block font-sans">
+        Quote of the day
+        <span class="block border-b-4 w-[80px] sm:w-[100px] mx-auto border-orange-400 mt-1"></span>
+      </h1>
+
+      <!-- Quote Text -->
+      <div class="flex justify-center items-center pt-6 sm:pt-8 font-semibold text-sm sm:text-lg md:text-xl px-1 sm:px-4 md:px-8 text-[#78350F]">
+        <p id="quoteLine" class="leading-relaxed text-center">
+          "The only way to do great work is to love what you do."
+        </p>
+      </div>
+
+      <!-- Author -->
+      <div class="flex justify-end">
+        <div class="text-xs sm:text-sm md:text-lg font-semibold text-[#78350F] pt-4 sm:pt-6 inline-block font-sans pr-2 sm:pr-6 md:pr-8">
+          <p id="author">Steve Jobs</p>
+          <span class="block border-b-2 w-[50px] sm:w-[60px] mx-auto border-orange-400 mt-1"></span>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 pt-4 sm:pt-6">
+        <button id="newQuoteBtn" class="w-full sm:w-auto border-2 rounded-full px-3 sm:px-4 py-2 bg-emerald-300 text-white hover:scale-105 hover:bg-emerald-500 transition-transform duration-300">
+          New Quote
+        </button>
+        <button id="tweetBtn" class="w-full sm:w-auto border-2 rounded-full px-3 py-2 sm:px-4 text-[#B45309] border-emerald-300 bg-white hover:scale-105 hover:bg-yellow-300 transition-transform duration-300">
+          <i class="fa-brands fa-twitter text-sky-500 pr-1"></i>Tweet
+        </button>
+      </div>
+
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
